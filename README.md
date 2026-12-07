@@ -1,2 +1,3 @@
-# internship-project-01
-python code
+int age
+git name
+git mark
